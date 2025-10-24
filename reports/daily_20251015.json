@@ -1,0 +1,201 @@
+{
+  "date": "2025-10-15T09:05:02.790Z",
+  "events_today_by_source": [
+    {
+      "_id": "hashtag",
+      "c": 1069
+    },
+    {
+      "_id": "chips",
+      "c": 250
+    },
+    {
+      "_id": "comment",
+      "c": 180
+    },
+    {
+      "_id": "title",
+      "c": 134
+    },
+    {
+      "_id": "desc",
+      "c": 84
+    },
+    {
+      "_id": "suggest",
+      "c": 73
+    }
+  ],
+  "keywords_top20": [
+    {
+      "text": "치매 예방",
+      "sourceCount": 16,
+      "seniorScore": 0.57,
+      "domainTags": [
+        "health"
+      ]
+    },
+    {
+      "text": "치매예방",
+      "sourceCount": 12,
+      "seniorScore": 0.21,
+      "domainTags": []
+    },
+    {
+      "text": "두뇌운동",
+      "sourceCount": 11,
+      "seniorScore": 0.21,
+      "domainTags": []
+    },
+    {
+      "text": "시니어건강",
+      "sourceCount": 11,
+      "seniorScore": 0.30999999999999994,
+      "domainTags": []
+    },
+    {
+      "text": "33333",
+      "sourceCount": 10,
+      "seniorScore": 0.09,
+      "domainTags": []
+    },
+    {
+      "text": "퀴즈",
+      "sourceCount": 9,
+      "seniorScore": 0.09,
+      "domainTags": []
+    },
+    {
+      "text": "관찰력",
+      "sourceCount": 9,
+      "seniorScore": 0.09,
+      "domainTags": []
+    },
+    {
+      "text": "틀린그림찾기",
+      "sourceCount": 9,
+      "seniorScore": 0.19799999999999998,
+      "domainTags": []
+    },
+    {
+      "text": "치매",
+      "sourceCount": 9,
+      "seniorScore": 0.57,
+      "domainTags": [
+        "health"
+      ]
+    },
+    {
+      "text": "시니어",
+      "sourceCount": 8,
+      "seniorScore": 0.19,
+      "domainTags": []
+    },
+    {
+      "text": "뇌운동",
+      "sourceCount": 8,
+      "seniorScore": 0.21,
+      "domainTags": []
+    },
+    {
+      "text": "치매예방퀴즈",
+      "sourceCount": 7,
+      "seniorScore": 0.21,
+      "domainTags": []
+    },
+    {
+      "text": "고혈압",
+      "sourceCount": 7,
+      "seniorScore": 0.62,
+      "domainTags": [
+        "health"
+      ]
+    },
+    {
+      "text": "노후준비",
+      "sourceCount": 7,
+      "seniorScore": 0.09,
+      "domainTags": []
+    },
+    {
+      "text": "다른그림찾기",
+      "sourceCount": 7,
+      "seniorScore": 0.09,
+      "domainTags": []
+    },
+    {
+      "text": "두뇌건강",
+      "sourceCount": 7,
+      "seniorScore": 0.21,
+      "domainTags": []
+    },
+    {
+      "text": "어르신",
+      "sourceCount": 6,
+      "seniorScore": 0.09,
+      "domainTags": []
+    },
+    {
+      "text": "뇌건강",
+      "sourceCount": 6,
+      "seniorScore": 0.21,
+      "domainTags": []
+    },
+    {
+      "text": "치매 예방퀴즈",
+      "sourceCount": 6,
+      "seniorScore": 0.57,
+      "domainTags": [
+        "health"
+      ]
+    },
+    {
+      "text": "두뇌게임",
+      "sourceCount": 6,
+      "seniorScore": 0.09,
+      "domainTags": []
+    }
+  ],
+  "domain_distribution": [
+    {
+      "_id": null,
+      "c": 949
+    },
+    {
+      "_id": "health",
+      "c": 121
+    },
+    {
+      "_id": "finance",
+      "c": 79
+    },
+    {
+      "_id": "lifestyle",
+      "c": 9
+    },
+    {
+      "_id": "social",
+      "c": 7
+    },
+    {
+      "_id": "education",
+      "c": 4
+    },
+    {
+      "_id": "mind",
+      "c": 2
+    },
+    {
+      "_id": "wisdom",
+      "c": 1
+    },
+    {
+      "_id": "relationship",
+      "c": 1
+    },
+    {
+      "_id": "digital",
+      "c": 1
+    }
+  ]
+}

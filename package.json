@@ -1,0 +1,33 @@
+{
+  "name": "senior-keyword-pipeline",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node jobs/run_collect_all.js",
+    "dev": "node --watch jobs/run_collect_all.js",
+    "jobs:hello": "node jobs/hello.js",
+    "apply:indexes:video": "node scripts/apply_video_indexes.js",
+    "fetch:recent_videos": "node jobs/fetch_recent_videos.js",
+    "fetch:channel_stats": "node jobs/fetch_channel_stats.js",
+    "stats:light": "node jobs/enrich_videos_stats_light.js",
+    "metrics:enrich": "node jobs/enrich_video_metrics.js",
+    "report:daily": "node jobs/report_daily.js",
+    "rescore:keywords": "node jobs/rescore_keywords.js",
+    "seed:governor": "node jobs/seed_governor.js",
+    "report:opps": "node jobs/opportunity_report.js",
+    "titles:gen": "node jobs/generate_titles.js",
+    "seed:sanitize": "node jobs/seed_sanitizer.js",
+    "seed:channels": "node jobs/seed_channels.js",
+    "seed:keywords": "node jobs/seed_keywords.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "fast-xml-parser": "^5.3.0",
+    "mongoose": "^8.19.1",
+    "node-cron": "^4.2.1",
+    "node-fetch": "^3.3.2"
+  }
+}
